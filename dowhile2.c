@@ -2,7 +2,7 @@
 int main(){
   
     int i = 1, n;
-    int even = 0, odd = 0;
+    int even = 0, odd = 1;
 
     do
     {
@@ -10,15 +10,15 @@ int main(){
         scanf("%d", &n);
 
         if (n % 2 == 0)
-            even ++;
+          even++;
 
         else
-            odd ++;
+            odd++;
 
             i++;
     }
 
-    while ( i <= 5);
+    while ( i <= 1);
 
     printf("Even numbers = %d\n", even);
     printf("Odd numbers = %d\n", odd);
