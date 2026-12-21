@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include<stdio.h>
 #include<math.h>
 int main() {
@@ -10,3 +11,6 @@ int main() {
 
     return 0;
 }
+=======
+    }
+>>>>>>> a1511d09c2032bf9d2cffb98da57c83a34226f92
